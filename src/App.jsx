@@ -6,8 +6,13 @@ function App()
 {
   return (
     <>
+    <div>
+     <h1 className="header">Resorts Lite</h1>
+
+    </div>
    
     <div className='main-container'>
+
        <Card image="src\assets\images\1.jpg" country="Indonesia" hotel="Gili Air Hotel"  rating={4.8} price="$589/night" />
        <Card image="src\assets\images\2.jpg" country="Seychelles" hotel="Hilton Resort" rating={4.2} price="$629/night"/>
        <Card image="src\assets\images\3.jpg" country="US Virgin Islands" hotel="Goa Resort" rating={3.5} price="$485/night"/>
